@@ -1,0 +1,474 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Mono&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    font-family: "Roboto", sans-serif;
+}
+h5{
+    font-weight: 400;
+}
+h2{
+    font-size: 3.5rem;
+}
+.pt-60{
+    padding-top: 60px;
+}
+.pb-60{
+    padding-bottom: 60px;
+}
+:root{
+    --bgcolor:#F8F9FA;
+    --bluecolor: #00bcd4;
+    --gradient:linear-gradient(to right ,#3264f5 2%, #7202bb 82%);
+}
+.bluecolor{
+    color: #00bcd4;
+}
+.text-linear-gradient ,.our-services h2,.mobile-app-content i{
+    background: linear-gradient(to right, #3264f5 2%, #7202bb 82%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 3rem;
+}
+.para-gray{
+    color: #999;
+    font-weight: 300;
+}
+.creative-work{
+    background: linear-gradient(to right ,#3264f5 2%, #7202bb 82%);
+    color: #fff;
+    
+}
+.creative-team-div img{
+    transition: transform 0.5s;
+}
+.creative-team-div img:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.creative-team-div{
+    overflow: hidden;
+}
+.creative-head-lower p{
+    font-weight: 200;
+}
+footer{
+    /* border: solid; */
+    background-color: #F8F9FA;
+    padding-top: 200px;
+    padding-bottom: 200px;
+}
+.copyright{
+    font-weight: 300;
+}
+.copyright a{
+    font-weight: 300;
+    color: #000;
+    text-decoration: none;
+}
+.copyright a:hover{
+    color: #666;
+}
+.contact-form h4 , .startup h4{
+    color: #00BCD4;
+    font-size: 20px;
+    font-weight: 400;
+}
+.contact-us{
+    width: 200px;
+    height: 50px;
+    border: 0;
+    border-radius: 30px;
+    background-image: linear-gradient(to right, #3264f5 0%, #7202bb 51%);
+    color: #fff;
+}
+.contact-us:hover{
+    background-image: linear-gradient(to right,  #7202bb 0%, #3264f5 51%);
+}
+.startup{
+    background-color: #F8F9FA;
+}
+.startup h2{
+    font-weight: 300;
+}
+.startup h3{
+    font-weight: 400;
+    font-size: 1.5rem;
+}
+.startup h3 i{
+    font-weight: 400;
+    background: linear-gradient(to right, #3264f5 2%, #7202bb 82%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.living-dreams{
+    background-color: var(--bgcolor);
+}
+.iphone-present{
+    position: relative;
+}
+.iphone-2{
+    position: absolute;
+    top: 64px;
+    left: 78px;
+    width: 59%;
+}
+
+.project-completed{
+    background-image: url(https://templates.acrothemes.com/wexim/images/bg-img7.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.project-content{
+    text-align: center;
+    padding-top: 160px;
+    padding-bottom: 160px;
+    color: #fff;
+}
+.project-content h3 , .project-content h2 , .project-content h4{
+    font-weight: 400;
+}
+.project-content h3{
+    font-size: 45px;
+}
+.txt{
+    border: none !important;
+    width: 50% !important;
+}
+
+.starter-plan{
+    background-color: #F8F9FA;
+    padding: 80px 100px;
+    border-radius: 20px;
+}
+.starter-plan h3{
+    font-weight: 300;
+    color: #000;
+    font-size: 35px;
+}
+.starter-plan p{
+    font-weight: 300;
+    color: #000;
+    padding-top: 10px;
+}
+.starter-plan ul li{
+    background-image: url(https://cdn2.iconfinder.com/data/icons/onebit/PNG/onebit_34.png);
+    background-repeat: no-repeat;
+    padding-left: 20px;
+    background-position: left center;
+    background-size: 20px 20px;
+    line-height: 2;
+}
+.starter-plan ul li a{
+    color: #000;
+    font-weight: 300;
+
+}
+.starter-plan-button{
+    width: 100%;
+    height: 60px;
+    border: 0;
+    border-radius: 30px;
+    background-color: var(--bluecolor);
+    color: #fff;
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: capitalize;
+    letter-spacing: 2px;
+}
+.starter-plan:hover{
+    background-color: var(--bluecolor);
+    
+}
+.starter-plan:hover button{
+    background-color: #fff;
+    color:#000;
+}
+.starter-plan:hover h3 , .starter-plan:hover p , .starter-plan:hover li a{
+    color: #fff;
+}
+.starter-plan:hover h3 .starter-plan-button , .starter-plan-right:hover .starter-plan-button{
+    background: none;
+    background-color: #fff !important;
+    color: #000 !important;
+}
+.starter-plan{
+    margin: 30px 20px;
+    width: calc(50% - 40px);
+}
+.starter-plan-right span , .starter-plan span{
+    font-size: 40px;
+}
+.starter-plan-right  sup , .starter-plan sup{
+    font-size: 20px;
+    margin: 0;
+    top: -20px;
+}
+.starter-plan-right:hover button{
+    background-color: #fff !important;
+    color: #000 !important;
+}
+.starter-plan-right:hover{
+    background: linear-gradient(to right, #7202bb 2%, #3264f5 82%) !important;
+}
+
+header{
+    position: relative;
+}
+.top-menu ,.social-icon , .menu-mobile , .header-content-text {
+    position: absolute;
+}
+.menu-mobile{
+    /* border: solid; */
+    width: 40px;
+    height: 40px;
+    top: 3.2%;
+    right: 2%;
+    font-size: 30px;
+    cursor: pointer;
+}
+.top-menu{
+    /* border: solid; */
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.top-menu a{
+    padding-right: 40px;
+    padding-left: 40px;
+    color: #000 !important;
+}
+.header-content img{
+    margin-top: -150px;
+}
+.social-icon{
+    /* border: solid; */
+    width: 30px;
+    right: 2%;
+    top: 35%;
+    padding: 5px;
+}
+.social-icon i{
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+.header-content-text{
+    left: 50%;
+    top: 50%;
+    /* border: solid; */
+    width: 700px;
+    height: 500px;
+    margin-top: -250px;
+    margin-left: -350px;
+    text-align: center;
+}
+.header-content-text h2:first-child{
+    font-weight: 100;
+    font-size: 80px;
+    letter-spacing: 3;
+}
+.header-content-text h2:nth-child(2){
+    font-size: 80px;
+}
+.header-content-text h2:nth-child(3){
+    font-weight: 100;
+    font-size: 80px;
+    letter-spacing: 3;
+}
+.header-content-text{
+
+}
+.map-content{
+    background-image: linear-gradient(to right , rgba(50, 100, 245, 0.8), rgba(114, 2, 187, 0.8)), url(https://templates.acrothemes.com/wexim/images/address-image.jpg);
+    background-position: left -200px;
+
+}
+.map-content{
+    color: #fff;
+    text-align: center;
+    padding-top: 90px;
+}
+.map-content p{
+    font-weight: 200;
+}
+.award-content{
+    background-image: linear-gradient(to right , rgba(50, 100, 245, 0.8), rgba(114, 2, 187, 0.8)), url(https://templates.acrothemes.com/wexim/images/bg-img1.jpg); 
+    background-position: left -300px;
+}
+.award-slider-image{
+    width: 15% !important;
+}
+.bt-carousel-indicators{
+    position: absolute;
+    bottom: -30px;
+}
+.bt-carousel-button{
+    color: black;
+}
+.grid-example{
+    max-width: 100% !important;
+    /* height: 600px;
+    border: solid; */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    grid-template-rows: repeat(auto-fit, minmax(220px,1fr));
+}
+.box-grid{
+    /* border: solid;
+    height: 200px; */
+    overflow: hidden;
+}
+.box-grid img{
+    width: 100%;
+    height: 100%;
+}
+.hv-expand{
+    grid-row: span 2;
+    grid-column: span 2;
+}
+.v-expand{
+    grid-row: span 2;
+}
+.h-expand{
+    grid-column: span 2;
+}
+
+@media screen and (max-width:575px) {
+    .creative-head-upper{
+        width: 90% !important;
+    }
+    .creative-head-upper p{
+        text-align: justify !important;
+        padding-top: 20px;
+    }
+    .creative-team-div img , .creative-team-div{
+        width: 75% !important;
+    }
+    .carousel-control-prev-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0'/%3e%3c/svg%3e");
+    }
+    .carousel-control-next-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708'/%3e%3c/svg%3e");
+    }
+    footer{
+        padding-top: 100px;
+        padding-bottom: 100px;
+    }
+    .contact-form-div{
+        width: 95% !important;
+    }
+    .contact-form-div .col-xxl-6{
+        padding-bottom: 1.5rem !important;
+    }
+    .contact-form-div .row{
+        padding-bottom: 0 !important;
+    }
+    .contact-form h2{
+        font-size: 50px !important;
+    }
+    .startup{
+        text-align: center;
+    }
+    .startup p{
+        width: 85% !important;
+        margin: auto;
+        padding-bottom: 10px;
+    }
+    .startup h2{
+        font-size: 2.5rem;
+    }
+    .startup .col-xl-6 , .startup .col-xl-5{
+        margin-bottom: 20px;
+    }
+    .living-dream-content{
+        /* border: solid; */
+        text-align: center;
+    }
+    .living-dream-content p{
+        width: 95% !important;
+    }
+    .living-dream-content h2{
+        font-size: 40px;
+    }
+    .living-dream-content-top{
+        order: 2;    
+    }
+    .living-dream-content-bottom{
+        order: 1;
+        margin-bottom: 20px;
+    }
+    .living-dream-content-top-1{
+        margin-bottom: 20px;
+    }
+    .our-service-bottom{
+        width: 95% !important;
+    }
+    .iphone-2{
+    position: absolute;
+    top: 48px;
+        left: 61px;
+        width: 58%;
+    }
+    .project-completed{
+        background-position: -400px top;
+
+    }
+    .project-content{
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+    .starter-plan{
+        width: 95%! important;
+        margin: auto;
+        padding: 20px 30px;
+    }
+    .starter-plan h3 , .starter-plan p{
+        text-align: center;
+    }
+    .map-content{
+        padding-bottom: 30px;
+    }
+    .award-slider-image{
+        width: 35% !important;
+    }
+    .header-content img{
+        height: 450px !important;
+        width: 100%;
+    }
+    .logo-image{
+        position: absolute;
+        left: 4%;
+        top: 4%;
+    }
+    .header-content-text{
+        width: 80%;
+        left: 50%;
+        top: 50%;
+        margin-left: -40%;
+        margin-top: -80px;
+        height: 250px;
+    }
+    .header-content-text h2{
+        font-size: 25px !important;
+    }
+    .header-content-text p{
+        font-size: 14px !important;
+    }
+    .header-content-text button{
+        width: 100px;
+        height: 30px;
+    }
+    .top-menu{
+        display: none;
+    }
+    .grid-box-8{
+        grid-column: span 2 !important;
+    }
+    .grid-example .v-expand{
+        grid-row: span 1 !important;
+    }
+}
+
